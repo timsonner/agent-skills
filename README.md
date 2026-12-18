@@ -151,6 +151,7 @@ Authorized assessment notes live under `pentest/`, `defender-opsec/`, and `wslc-
 | `drive-hyprland/` | Local Hyprland workspaces, click, type, screenshots |
 | `wayland-screen-watch/` | Continuous Wayland portal capture, changed-frame JPEGs for any vision model, ydotool/wtype actuator |
 | `wsl-containers/` | `wslc` container build, run, and publish notes |
+| `docker-containers/` | Docker CLI, Compose v2, and Engine API v1.57 |
 | `podman/` | Podman create, run, exec, compose, tear down |
 | `proxmox-system-administration/` | Proxmox VE host administration |
 | `proxmox-vm-recovery/` | Stuck UEFI/OVMF VM boot recovery |
