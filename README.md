@@ -14,6 +14,7 @@ The package is this git repository. It does not build an application, and it doe
 - A harness that can read `SKILL.md` or `AGENTS.md`.
 - Workstation drive on Windows: Windows PowerShell. `windows-ui-inject/scripts/Invoke-MstscConnect.ps1` prefers Windows PowerShell 5.1 because it uses `Add-Type` and `System.Drawing`. The desktop image is separate from this repo.
 - Local Hyprland (`drive-hyprland`): a Hyprland session, `python3`, `hyprctl`, `grim`, `wtype`, and `ydotool` with `ydotoold` and a writable `/dev/uinput`. `drive-hyprland/scripts/install.sh host` installs packages with `omarchy` or `pacman` when one of those is on `PATH`.
+- `wayland-screen-watch` needs Python 3.10+, PyGObject with GStreamer, the PipeWire GStreamer plugin, PipeWire, and xdg-desktop-portal; `dbus-next`, `numpy`, and `pillow` from its `scripts/requirements.txt`; `ydotool` only for real input.
 - PDF training scripts: Python 3 and PyMuPDF (`import fitz`). OCR is optional (`pytesseract` and Pillow). `to_datum.py`, `train_lora.py`, and `test_finetuned.py` need the Tinker SDK (`pip install tinker`). The skill text records `tinker` 0.23.0 as verified.
 - `mcp-server/SKILL.md` is a Python MCP server specification. It documents Python 3.10+ and the MCP Python SDK. This repo does not ship a server package for it.
 - `buzz-relay-self-host/scripts/verify-pair-endpoint.sh` needs `curl`. `jq` is optional.
@@ -148,6 +149,7 @@ Authorized assessment notes live under `pentest/`, `defender-opsec/`, and `wslc-
 | `windows-ui-inject/` | Windows mouse and keyboard injection, including `mstsc` |
 | `browser-read-bypass/` | Alias of `windows-ui-inject` |
 | `drive-hyprland/` | Local Hyprland workspaces, click, type, screenshots |
+| `wayland-screen-watch/` | Continuous Wayland portal capture, changed-frame JPEGs for any vision model, ydotool/wtype actuator |
 | `wsl-containers/` | `wslc` container build, run, and publish notes |
 | `podman/` | Podman create, run, exec, compose, tear down |
 | `proxmox-system-administration/` | Proxmox VE host administration |
